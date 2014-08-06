@@ -1,6 +1,10 @@
 # Goals
 The goal of this API is to provide a simple, event-driven, interface to receive a device's accelerometer data.
 
+# Implementation
+
+* IAccelerometer.java
+
 # Approach Notes
 An accelerometer is a sensor that gives a measurement of the rate of change of magnitude and direction of velocity of a device (i.e., the acceleration). This API allows a developer to asynchronously query the device's accelerometer and/or to "watch" the accelerometer and, through callbacks, be notified of changes over time. A device's accelerometer provides a measurement of acceleration relative to a resting state and along 3 different axes. These axes are defined with respect to the default orientation of the screen (or keyboard on laptop devices).
 * x-axis
