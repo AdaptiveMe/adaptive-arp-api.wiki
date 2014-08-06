@@ -1,5 +1,5 @@
 # Implementation
-| Source Definition							| Java | Obj-C | CSharp | ActionScript |
+| Source Definition							| Java | ObjC | C# | AS |
 |-----------------------------------------|------|-------------|--------|--------------|
 | me/adaptive/arp/api/IAccelerometer.java | **1.0** | | | |
 | me/adaptive/arp/api/IAds.java | | | | |
