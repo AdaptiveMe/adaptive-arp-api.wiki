@@ -1,6 +1,10 @@
 # Goals
 The goal of this API is to expose device, operating system and runtime specific capabilities. These capabilities are used by hybrid applications to determine the types of functions that are available on the platform at runtime. The aim is to expose these capabilities at DOM level so that HTML applications can customize their presentation and enable/disable features depending on the platform’s capabilities. This type of functionality is especially important for universal applications that are engineered to run on multiple device types with a multiplicity of viewport dimensions and hardware characteristics yet seeking to maintain a single and common code-base. This API is at the very core of the system and is expected to provide data to the hybrid application as well as other components and APIs of the platform.
 
+# Implementation
+
+* me.adaptive.arp.api.ICapabilities.java
+
 # Approach Notes
 For the needs of a hybrid application, a simple high-level API is desired. The API should provide the least viable set functions to determine the presence of certain features on the platform. The Capabilities API provides read-only values that are not generally expected to change during an application's lifecycle - therefore, the API is does expected to provide functions with support for callbacks. In general terms, the following statements apply:
 * Checking for the availability of a specific capability should respond with true or false - true where the specific capability is supported, false otherwise. 
