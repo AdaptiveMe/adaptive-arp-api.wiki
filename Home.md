@@ -66,15 +66,15 @@
 ### Synchronous & Asynchronous Mode
 The APIs provide a blend of synchronous and asynchronous methods – ECMAScript supports both of these:
 * Synchronous Mode: Methods using this mode do not return responses or control to the caller until the invocation is complete.
-* Asynchronous Mode: Methods using this mode return control to the caller immediately and notify the caller (via callback or listeners) when the invocation has produced a result.
+* **Asynchronous Mode:** Methods using this mode return control to the caller immediately and notify the caller (via callback or listeners) when the invocation has produced a result.
 Callbacks & Listeners
 Both callback methods and listeners are supported by the APIs:
-* Callback: Callback interfaces are specified as arguments in a method that do not return results (void). When a method produces a result, the callback is invoked. Callback methods are used in scenarios that may trigger security prompts or may involve long-running operations (i.e. get geolocation, process image, etc.).
+* **Callback:** Callback interfaces are specified as arguments in a method that do not return results (void). When a method produces a result, the callback is invoked. Callback methods are used in scenarios that may trigger security prompts or may involve long-running operations (i.e. get geolocation, process image, etc.).
    * Callbacks provide a means to notify a success and an error condition.
    * A single Callback interface can accommodate both success and error methods but they can be provided as different Callbacks as arguments in a method invocation.
    * Callbacks may also be used to pass control to the application so that it can override results when a condition is met. For example, when a display is rotated, the application may wish to override the rotation and specify that the rotation should not take place; in this scenario, is a callback is registered, the application can respond with whether the rotation should occur or not.
    * While multiple listeners can be registered to listen for events, only the last callback passed as an argument in a method is applied overriding any previously registered callbacks. Therefore, either no or one callback can be available at any moment in time.
-* Listeners: Listeners are registered (and de-registered) using methods provided by the API. When an event occurs (a result is produced), all registered listeners are notified. APIs will continue notifying listeners until they have been deregistered. Listeners are used in scenarios where an event may occur several times during the application lifecycle (i.e. connectivity change, display orientation change, etc.).
+* **Listeners:** Listeners are registered (and de-registered) using methods provided by the API. When an event occurs (a result is produced), all registered listeners are notified. APIs will continue notifying listeners until they have been deregistered. Listeners are used in scenarios where an event may occur several times during the application lifecycle (i.e. connectivity change, display orientation change, etc.).
 o	Listeners are notified from the moment they’re registered to the moment they’re de-registered.
 
 ### High-Level & Low-Level
