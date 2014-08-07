@@ -64,8 +64,10 @@
 # Approach
 
 ### Synchronous & Asynchronous Mode
+
 The APIs provide a blend of synchronous and asynchronous methods – ECMAScript supports both of these:
 * Synchronous Mode: Methods using this mode do not return responses or control to the caller until the invocation is complete.
+
 * **Asynchronous Mode:** Methods using this mode return control to the caller immediately and notify the caller (via callback or listeners) when the invocation has produced a result.
 Callbacks & Listeners
 Both callback methods and listeners are supported by the APIs:
@@ -78,4 +80,5 @@ Both callback methods and listeners are supported by the APIs:
 o	Listeners are notified from the moment they’re registered to the moment they’re de-registered.
 
 ### High-Level & Low-Level
+
 One size doesn't fit all - the general goal will be to provide the minimum viable interface definition depending on the scope of the API. The objective will be to flesh out APIs over time to ensure there is a balance between easier to use high-level APIs and low-level APIs for those needing additional control.
