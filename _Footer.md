@@ -1,1 +1,1 @@
-Forged with ♥ in Barcelona · :copyright: 2013 - 2014 adaptive.me / Carlos Lozano Diez.
+##### Forged with ♥ in Barcelona · © 2013 - 2014 [adaptive.me](http://adaptive.me) / [Carlos Lozano Diez](http://google.com/+CarlosLozano).
