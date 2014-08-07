@@ -1,5 +1,3 @@
-Welcome to the adaptive-arp-api wiki!
-
 # Implementation Status
 | Source Definition							| Java | ObjC | C# | AS |
 |-----------------------------------------|------|-------------|--------|--------------|
