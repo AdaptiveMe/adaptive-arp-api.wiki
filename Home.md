@@ -66,8 +66,8 @@
 ### Synchronous & Asynchronous Mode
 
 The APIs provide a blend of synchronous and asynchronous methods – ECMAScript supports both of these:
-* Synchronous Mode: Methods using this mode do not return responses or control to the caller until the invocation is complete.
 
+* **Synchronous Mode:** Methods using this mode do not return responses or control to the caller until the invocation is complete.
 * **Asynchronous Mode:** Methods using this mode return control to the caller immediately and notify the caller (via callback or listeners) when the invocation has produced a result.
 Callbacks & Listeners
 Both callback methods and listeners are supported by the APIs:
