@@ -77,7 +77,7 @@ Both callback methods and listeners are supported by the APIs:
    * Callbacks may also be used to pass control to the application so that it can override results when a condition is met. For example, when a display is rotated, the application may wish to override the rotation and specify that the rotation should not take place; in this scenario, is a callback is registered, the application can respond with whether the rotation should occur or not.
    * While multiple listeners can be registered to listen for events, only the last callback passed as an argument in a method is applied overriding any previously registered callbacks. Therefore, either no or one callback can be available at any moment in time.
 * **Listeners:** Listeners are registered (and de-registered) using methods provided by the API. When an event occurs (a result is produced), all registered listeners are notified. APIs will continue notifying listeners until they have been deregistered. Listeners are used in scenarios where an event may occur several times during the application lifecycle (i.e. connectivity change, display orientation change, etc.).
-o	Listeners are notified from the moment they’re registered to the moment they’re de-registered.
+   * Listeners are notified from the moment they’re registered to the moment they’re de-registered.
 
 ### High-Level & Low-Level
 
